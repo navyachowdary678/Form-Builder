@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Builder – No Drag</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar glass">
+    <h2>Elements</h2>
+    <button onclick="addElement('text')">Text Input</button>
+    <button onclick="addElement('email')">Email</button>
+    <button onclick="addElement('number')">Number</button>
+    <button onclick="addElement('password')">Password</button>
+    <button onclick="addElement('textarea')">Textarea</button>
+    <button onclick="addElement('select')">Dropdown</button>
+    <button onclick="addElement('radio')">Radio</button>
+    <button onclick="addElement('checkbox')">Checkbox</button>
+    <button onclick="addElement('date')">Date</button>
+    <button onclick="addElement('file')">File Upload</button>
+    <button onclick="addElement('submit')">Submit Button</button>
+</div>
+
+<div class="builder glass">
+    <h2>Form Builder</h2>
+    <div id="formArea" class="form-area"></div>
+
+    <div class="actions">
+        <button onclick="previewForm()">Preview</button>
+        <button onclick="exportHTML()">Export HTML</button>
+        <button onclick="exportJSON()">Export JSON</button>
+    </div>
+</div>
+
+<!-- Preview Modal -->
+<div id="previewModal" class="modal">
+    <div class="modal-content glass">
+        <span class="close" onclick="closePreview()">&times;</span>
+        <h2>Form Preview</h2>
+        <div id="previewArea"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    display: flex;
+    background: linear-gradient(135deg, #0a0a1a, #120022, #1b0044);
+    color: #e7e7ff;
+}
+
+.glass {
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 0, 255, 0.25);
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.25);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 14px;
+    margin: 6px 0;
+    background: rgba(0, 0, 30, 0.7);
+    border: 1px solid cyan;
+    color: #8ffcff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.builder {
+    flex: 1;
+    margin: 20px;
+}
+
+.form-element {
+    background: rgba(0, 0, 40, 0.5);
+    padding: 15px;
+    border: 1px solid cyan;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.form-element input,
+.form-element textarea,
+.form-element select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background: rgba(0, 0, 30, 0.6);
+    border: 1px solid #00eaff;
+    color: #affdff;
+    border-radius: 8px;
+}
+
+.remove-btn {
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: #ff3ec9;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 20px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    font-size: 26px;
+    cursor: pointer;
+}
